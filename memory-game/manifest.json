@@ -1,0 +1,23 @@
+{
+    "name": "Melody's Matching Game",
+    "short_name": "Melody's Game",
+    "description": "A memory matching game for Melody",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#fce4ec",
+    "theme_color": "#ff69b4",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "img/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

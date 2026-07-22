@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#ff69b4">
+    <meta name="description" content="A memory matching game for Melody">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Melody's Game">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="img/icon-192.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Melody's Matching Game</title>
+</head>
+<body>
+    <div id="bg-elements"></div>
+
+    <div class="container">
+        <header>
+            <h1>🐱 Melody's Matching Game 🐱</h1>
+            <div class="scoreboard">
+                <span class="score">Pairs: <strong id="pairs">0</strong> / 8</span>
+                <span class="score">Moves: <strong id="moves">0</strong></span>
+            </div>
+            <button class="btn" id="restart">🔀 New Game</button>
+        </header>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="win-overlay" id="win">
+            <div class="win-card">
+                <div class="win-emoji">🎉</div>
+                <h2>You did it, Melody!</h2>
+                <p>All pairs matched in <strong id="win-moves">0</strong> moves</p>
+                <button class="btn btn-big" onclick="startGame()">Play Again</button>
+            </div>
+        </div>
+
+        <div class="sticker-splash" id="sticker-splash">
+            <img src="sticker.webp" id="sticker-img" draggable="false">
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
